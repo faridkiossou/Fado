@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merci pour votre commande | FishMarket+</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #0a3d62, #5f27cd);
+      min-height: 100vh;
+    }
+
+    /* SECTION PRINCIPALE */
+    .merci-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    /* CARD CENTRALE */
+    .merci-container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      padding: 50px 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+    }
+
+    /* ICÔNE */
+    .icon {
+      width: 85px;
+      height: 85px;
+      background: linear-gradient(135deg, #1e90ff, #5f27cd);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+    }
+
+    /* TITRE */
+    h1 {
+      font-size: 2.2rem;
+      color: #0a3d62;
+      margin-bottom: 20px;
+    }
+
+    /* MESSAGE */
+    .message {
+      font-size: 1.1rem;
+      color: #444;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    /* BLOC INFO */
+    .info-box {
+      background: #f1f6ff;
+      padding: 22px;
+      border-radius: 14px;
+      margin-bottom: 35px;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .info-box strong {
+      color: #0a3d62;
+    }
+
+    .info-box a {
+      color: #5f27cd;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* BOUTON */
+    .btn-home {
+      display: inline-block;
+      padding: 15px 38px;
+      background: linear-gradient(135deg, #1e90ff, #5f27cd);
+      color: #fff;
+      border-radius: 35px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn-home:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(95, 39, 205, 0.5);
+    }
+
+    /* FOOT NOTE */
+    .note {
+      margin-top: 30px;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 480px) {
+      .merci-container {
+        padding: 40px 25px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .message {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="merci-section">
+    <div class="merci-container">
+
+      <div class="icon">✓</div>
+
+      <h1>Merci pour votre commande !</h1>
+
+      <p class="message">
+        Votre commande de poisson a été enregistrée avec succès.  
+        Notre équipe FishMarket+ vous contactera très rapidement
+        pour confirmer la disponibilité et organiser la livraison.
+      </p>
+
+      <div class="info-box">
+        <p><strong>Besoin d’aide immédiate ?</strong></p>
+        <p>
+          📞 Contactez-nous sur 
+          <a href="https://wa.me/22992953506" target="_blank">WhatsApp</a> 
+          ou via notre page 
+          <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        </p>
+      </div>
+
+      <a href="index.html" class="btn-home">
+        Retour au site
+      </a>
+
+      <p class="note">
+        🐟 Poissons frais du Bénin • Qualité • Confiance • Livraison rapide
+      </p>
+
+    </div>
+  </section>
+
+</body>
+</html>
